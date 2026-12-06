@@ -1,35 +1,46 @@
 <p align="center">
-  <img src="./banner.svg" alt="Savio Silveira - Roblox Developer" width="100%" />
+  <img src="./IA%20Engineer_%20Intelligent%20Solutions.png" alt="IA Engineer - Turning ideas into intelligent solutions" width="100%" />
 </p>
 
-## Connect with me 🤝
-
-<p align="left">
-  <a href="mailto:tgbusiness760@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/saviosilveira22"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
-
-## About Me 🙂
-
-- 🎮 Building **Liberty Central**, a GTA-style roleplay game on Roblox.
-- 🧩 Systems design, Luau scripting and core gameplay loops.
-- 🤖 Learning **AI engineering** — LLMs, APIs and building apps with them.
-- 🧠 Also studying Python, scripting and automation.
-- 🇧🇷 Based in Brazil.
-- 💬 Happy to collaborate on Roblox projects and game systems.
-
-## Tech 🛠️
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Luau-000080?style=for-the-badge&logo=lua&logoColor=white" />
-  <img src="https://img.shields.io/badge/Roblox_Studio-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
-
-## Stats 📊
+<h3 align="center">Savio Silveira</h3>
+<p align="center">Game developer · Studying AI engineering · Brazil</p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=saviosilveira22&theme=tokyonight&hide_border=true" height="170" />
+  <a href="mailto:tgbusiness760@gmail.com"><img src="https://img.shields.io/badge/Email-1d1d1f?style=flat-square&logo=gmail&logoColor=f5f5f7" /></a>
+  <a href="https://github.com/saviosilveira22"><img src="https://img.shields.io/badge/GitHub-1d1d1f?style=flat-square&logo=github&logoColor=f5f5f7" /></a>
+</p>
+
+---
+
+### About
+
+Game developer from Brazil, building on Roblox and learning AI engineering.
+I like systems that do something useful — game mechanics that hold up, and tools that automate the boring parts.
+
+### What I'm building
+
+**Liberty Central** — a GTA-style roleplay game on Roblox. Systems design, Luau scripting and the core gameplay loops.
+
+### Currently learning
+
+| Area | Focus |
+| :--- | :--- |
+| AI engineering | LLMs, APIs and building apps with them |
+| Luau | Roblox Studio, game systems |
+| Python | Scripting and automation |
+
+### Tech
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Luau-1d1d1f?style=flat-square&logo=lua&logoColor=f5f5f7" />
+  <img src="https://img.shields.io/badge/Roblox%20Studio-1d1d1f?style=flat-square&logo=roblox&logoColor=f5f5f7" />
+  <img src="https://img.shields.io/badge/Python-1d1d1f?style=flat-square&logo=python&logoColor=f5f5f7" />
+  <img src="https://img.shields.io/badge/Git-1d1d1f?style=flat-square&logo=git&logoColor=f5f5f7" />
+  <img src="https://img.shields.io/badge/VS%20Code-1d1d1f?style=flat-square&logo=visualstudiocode&logoColor=f5f5f7" />
+</p>
+
+### Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=saviosilveira22&theme=dark&hide_border=true&background=0D1117&ring=F5F5F7&fire=F5F5F7&currStreakLabel=F5F5F7" height="170" />
 </p>
