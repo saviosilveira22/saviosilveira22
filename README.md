@@ -21,6 +21,14 @@ I like systems that do something useful — game mechanics that hold up, and too
 
 **Liberty Central** — a GTA-style roleplay game on Roblox. Systems design, Luau scripting and the core gameplay loops.
 
+### Play something
+
+<p align="center">
+  <a href="https://saviosilveira22.github.io/snake/"><img src="https://img.shields.io/badge/▶%20%20Play%20Snake-f5f5f7?style=for-the-badge&labelColor=1d1d1f&color=f5f5f7" /></a>
+</p>
+
+<p align="center"><sub>A small game I built — runs in the browser, works on mobile. <a href="https://github.com/saviosilveira22/snake">Source</a></sub></p>
+
 ### Currently learning
 
 | Area | Focus |
@@ -35,6 +43,7 @@ I like systems that do something useful — game mechanics that hold up, and too
   <img src="https://img.shields.io/badge/Luau-1d1d1f?style=flat-square&logo=lua&logoColor=f5f5f7" />
   <img src="https://img.shields.io/badge/Roblox%20Studio-1d1d1f?style=flat-square&logo=roblox&logoColor=f5f5f7" />
   <img src="https://img.shields.io/badge/Python-1d1d1f?style=flat-square&logo=python&logoColor=f5f5f7" />
+  <img src="https://img.shields.io/badge/JavaScript-1d1d1f?style=flat-square&logo=javascript&logoColor=f5f5f7" />
   <img src="https://img.shields.io/badge/Git-1d1d1f?style=flat-square&logo=git&logoColor=f5f5f7" />
   <img src="https://img.shields.io/badge/VS%20Code-1d1d1f?style=flat-square&logo=visualstudiocode&logoColor=f5f5f7" />
 </p>
